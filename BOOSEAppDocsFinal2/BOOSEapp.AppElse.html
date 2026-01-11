@@ -221,7 +221,7 @@ Class AppElse  <a class="header-action link-secondary" title="View source" href=
 
   <h3 id="BOOSEapp_AppElse__ctor" data-uid="BOOSEapp.AppElse.#ctor">
   AppElse()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppElse.cs/#L12"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppElse.cs/#L11"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -251,7 +251,7 @@ Class AppElse  <a class="header-action link-secondary" title="View source" href=
 
   <h3 id="BOOSEapp_AppElse_CorrespondingEnd" data-uid="BOOSEapp.AppElse.CorrespondingEnd">
   CorrespondingEnd
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppElse.cs/#L10"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppElse.cs/#L9"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -286,7 +286,7 @@ Class AppElse  <a class="header-action link-secondary" title="View source" href=
 
   <h3 id="BOOSEapp_AppElse_CheckParameters_System_String___" data-uid="BOOSEapp.AppElse.CheckParameters(System.String[])">
   CheckParameters(string[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppElse.cs/#L18"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppElse.cs/#L16"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -317,10 +317,12 @@ Class AppElse  <a class="header-action link-secondary" title="View source" href=
 
   <h3 id="BOOSEapp_AppElse_Compile" data-uid="BOOSEapp.AppElse.Compile">
   Compile()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppElse.cs/#L23"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppElse.cs/#L29"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 summary"><p>Compiles the &quot;else&quot; conditional command, linking it to its corresponding &quot;if&quot; block and updating program
+state accordingly.</p>
+</div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
@@ -335,7 +337,19 @@ Class AppElse  <a class="header-action link-secondary" title="View source" href=
 
 
 
+  <h4 class="section" id="BOOSEapp_AppElse_Compile_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This method ensures that the &quot;else&quot; command is properly matched with a preceding &quot;if&quot;
+command. It updates the program's control flow by linking the &quot;else&quot; to its corresponding &quot;if&quot; and prepares
+the program stack so that subsequent &quot;end if&quot; statements close the correct block. If there is no matching
+&quot;if&quot; block, or if the block types do not align, an exception is thrown.</p>
+</div>
 
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><span class="xref">CommandException</span></dt>
+    <dd><p>Thrown if there is no matching &quot;if&quot; block for the &quot;else&quot; command, or if the last open block is not an &quot;if&quot;.</p>
+</dd>
+  </dl>
 
 
 

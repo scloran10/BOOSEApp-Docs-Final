@@ -6,7 +6,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Class AppStoredProgram | SCbooseApp ">
       
-      <meta name="description" content="Custom StoredProgram that supports BOOSEapp variable types (AppInt/AppReal/AppBoolean).">
+      <meta name="description" content="Represents a stored program that operates within an application context and provides variable management for application-specific types.">
       <link rel="icon" href="../favicon.ico">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -89,7 +89,7 @@
 
 
   <h1 id="BOOSEapp_AppStoredProgram" data-uid="BOOSEapp.AppStoredProgram" class="text-break">
-Class AppStoredProgram  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L9"><i class="bi bi-code-slash"></i></a>
+Class AppStoredProgram  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L15"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -97,7 +97,8 @@ Class AppStoredProgram  <a class="header-action link-secondary" title="View sour
   <dl><dt>Assembly</dt><dd>BOOSEapp.dll</dd></dl>
   </div>
 
-  <div class="markdown summary"><p>Custom StoredProgram that supports BOOSEapp variable types (AppInt/AppReal/AppBoolean).</p>
+  <div class="markdown summary"><p>Represents a stored program that operates within an application context and provides variable management for
+application-specific types.</p>
 </div>
   <div class="markdown conceptual"></div>
 
@@ -372,6 +373,12 @@ Class AppStoredProgram  <a class="header-action link-secondary" title="View sour
 
 
 
+  <h2 id="BOOSEapp_AppStoredProgram_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p> <a class="xref" href="../BOOSEAppDocsFinal/BOOSEapp.AppStoredProgram.html">AppStoredProgram</a> extends <span class="xref">BOOSE.StoredProgram</span> to support variable
+    updates and retrievals for application-specific types, such as <code>AppInt</code>, <code>AppReal</code>, and
+    <code>AppBoolean</code>, as well as compatibility with legacy BOOSE types. </p> <p> This class is typically used
+    in scenarios where a program needs to interact with a canvas or graphical context through the <a class="xref" href="../BOOSEAppDocsFinal/BOOSEapp.AppStoredProgram.html#BOOSEapp_AppStoredProgram_AppCanvasRef">AppCanvasRef</a> property. </p>
+</div>
 
 
   <h2 class="section" id="constructors">Constructors
@@ -382,7 +389,7 @@ Class AppStoredProgram  <a class="header-action link-secondary" title="View sour
 
   <h3 id="BOOSEapp_AppStoredProgram__ctor_BOOSE_ICanvas_" data-uid="BOOSEapp.AppStoredProgram.#ctor(BOOSE.ICanvas)">
   AppStoredProgram(ICanvas)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L13"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L19"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -417,7 +424,7 @@ Class AppStoredProgram  <a class="header-action link-secondary" title="View sour
 
   <h3 id="BOOSEapp_AppStoredProgram_AppCanvasRef" data-uid="BOOSEapp.AppStoredProgram.AppCanvasRef">
   AppCanvasRef
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L11"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L17"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -452,7 +459,7 @@ Class AppStoredProgram  <a class="header-action link-secondary" title="View sour
 
   <h3 id="BOOSEapp_AppStoredProgram_GetVarValue_System_String_" data-uid="BOOSEapp.AppStoredProgram.GetVarValue(System.String)">
   GetVarValue(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L76"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L81"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -488,7 +495,7 @@ Class AppStoredProgram  <a class="header-action link-secondary" title="View sour
 
   <h3 id="BOOSEapp_AppStoredProgram_UpdateVariable_System_String_System_Boolean_" data-uid="BOOSEapp.AppStoredProgram.UpdateVariable(System.String,System.Boolean)">
   UpdateVariable(string, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L57"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L62"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -521,7 +528,7 @@ Class AppStoredProgram  <a class="header-action link-secondary" title="View sour
 
   <h3 id="BOOSEapp_AppStoredProgram_UpdateVariable_System_String_System_Double_" data-uid="BOOSEapp.AppStoredProgram.UpdateVariable(System.String,System.Double)">
   UpdateVariable(string, double)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L38"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L43"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -554,7 +561,7 @@ Class AppStoredProgram  <a class="header-action link-secondary" title="View sour
 
   <h3 id="BOOSEapp_AppStoredProgram_UpdateVariable_System_String_System_Int32_" data-uid="BOOSEapp.AppStoredProgram.UpdateVariable(System.String,System.Int32)">
   UpdateVariable(string, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L18"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L24"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -587,7 +594,7 @@ Class AppStoredProgram  <a class="header-action link-secondary" title="View sour
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L9" class="edit-link">Edit this page</a>
+          <a href="https://github.com/ASE2025repos/ase-boose-assignment-scloran10/blob/main/BOOSEapp/AppStoredProgram.cs/#L15" class="edit-link">Edit this page</a>
         </div>
 
 
